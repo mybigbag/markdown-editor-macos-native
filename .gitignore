@@ -1,0 +1,4 @@
+# macOS
+.DS_Store
+# Build artifacts
+# Xcode/SwiftPM generated files (common placeholders)
